@@ -3769,5 +3769,187 @@
     "minPersonnel": 2,
     "maxPersonnel": 8,
     "schooling": null
+  },
+  "152": {
+    "caption": "TS-Spoor",
+    "credits": 25000,
+    "coins": 25,
+    "staff": {
+      "min": 5,
+      "max": 7,
+      "training": {
+        "Brandweer": {
+          "railway_fire": {
+            "all": true
+          }
+        }
+      }
+    },
+    "possibleBuildings": [
+      0,
+      17,
+      27
+    ],
+    "minPersonnel": 5,
+    "maxPersonnel": 7,
+    "schooling": {
+      "Brandweer": {
+        "Incidentenbestrijder spoor": {
+          "all": true
+        }
+      }
+    },
+    "waterTank": 2000,
+    "wtank": 2000,
+    "foamTank": 150,
+    "ftank": 150,
+    "pumpcap": 2000
+  },
+  "153": {
+    "caption": "DB-RI",
+    "credits": 25000,
+    "coins": 15,
+    "staff": {
+      "min": 2,
+      "max": 6,
+      "training": {
+        "Brandweer": {
+          "thatched_roof_firefighting": {
+            "all": true
+          }
+        }
+      }
+    },
+    "possibleBuildings": [
+      0,
+      17
+    ],
+    "minPersonnel": 2,
+    "maxPersonnel": 6,
+    "schooling": {
+      "Brandweer": {
+        "Specialist Rietdakbrandbestrijding": {
+          "all": true
+        }
+      }
+    }
+  },
+  "154": {
+    "caption": "RIA",
+    "credits": 6000,
+    "coins": 6,
+    "staff": {
+      "min": 0,
+      "max": 0
+    },
+    "possibleBuildings": [
+      0,
+      17
+    ],
+    "special": "Benodigd een speciale opleiding in het trekkend voertuig. (Specialist Rietdakbrandbestrijding)",
+    "minPersonnel": 0,
+    "maxPersonnel": 0,
+    "schooling": null
+  },  
+  "155": {
+    "caption": "DB-VI",
+    "credits": 25000,
+    "coins": 12,
+    "staff": {
+      "min": 4,
+      "max": 6,
+      "training": {
+        "Brandweer": {
+          "livestock_fire_count": {
+            "all": true
+          }
+        }
+      }
+    },
+    "possibleBuildings": [
+      0,
+      17
+    ],
+    "minPersonnel": 4,
+    "maxPersonnel": 6,
+    "schooling": {
+      "Brandweer": {
+        "Veeredder": {
+          "all": true
+        }
+      }
+    }
+  },
+  "156": {
+    "caption": "VIA",
+    "credits": 6000,
+    "coins": 6,
+    "staff": {
+      "min": 0,
+      "max": 0
+    },
+    "possibleBuildings": [
+      0,
+      17
+    ],
+    "special": "Benodigd een speciale opleiding in het trekkend voertuig. (Veeredder)",
+    "minPersonnel": 0,
+    "maxPersonnel": 0,
+    "schooling": null
+  },
+  "157": {
+    "caption": "DB-BRB",
+    "color": "#ff1500",
+    "credits": 45000,
+    "coins": 15,
+    "staff": {
+      "min": 3,
+      "max": 3,
+      "training": {
+        "Brandweer": {
+          "fire_extinguisher_robot": {
+            "all": true
+          }
+        }
+      }
+    },
+    "icon": "truck-moving",
+    "possibleBuildings": [0, 17],
+    "waterTank": 10000
+  },
+  "158": {
+    "caption": "Blusboot",
+    "color": "#ff1500",
+    "credits": 150000,
+    "coins": 20,
+    "staff": {
+      "min": 2,
+      "max": 6,
+      "training": {
+        "Brandweer": {
+          "firefighting_marine": {
+            "min": 1
+          },
+          "firefighting_marine_captain": {
+            "min": 1
+          }
+        }
+      }
+    },
+    "icon": "ship",
+    "possibleBuildings": [28]
+  },
+  "159": {
+    "caption": "BMH-BRB",
+    "color": "#ff1500",
+    "credits": 6000,
+    "coins": 6,
+    "staff": {
+      "min": 0,
+      "max": 0
+    },
+    "icon": "square",
+    "possibleBuildings": [0, 17],
+    "special": "Benodigd een speciale opleiding in het trekkend voertuig. (Manschap Blusrobot)"
   }
 }
